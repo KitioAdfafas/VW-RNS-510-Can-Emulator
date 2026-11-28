@@ -174,6 +174,8 @@ trademarks of their owners and are used here only to describe compatibility.
 
 Copyright (C) 2026 KitioAdfafas
 
+Developed with help from Claude (Anthropic).
+
 Licensed under [GPL-3.0](LICENSE). You can use, change and share this project,
 including commercially. If you distribute a changed version, you must publish its
 source under the same license. Sections 15 and 16 of the license also state that
