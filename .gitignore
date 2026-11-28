@@ -1,0 +1,12 @@
+# Installers and large binaries
+*.exe
+
+# Session logs and saved captures written by the app
+bench/
+
+# Python
+__pycache__/
+*.pyc
+build/
+dist/
+*.spec

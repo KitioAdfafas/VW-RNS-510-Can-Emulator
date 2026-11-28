@@ -1,0 +1,19 @@
+{
+  "name": "RNS 510 (Passat B6)",
+  "frames": {
+    "575": {"name": "Ignition", "period": 200, "data": "10 00 00 20"},
+    "635": {"name": "Illumination", "period": 200, "data": "00 00 FE"},
+    "531": {"name": "Reverse gear", "period": 50, "data": "00 00 00 00",
+            "counter": {"byte": 2, "mirror": 3, "step": "10"}},
+    "5C1": {"name": "Wheel buttons", "period": 730, "data": "00 00 00 60"},
+    "65D": {"name": "Clock", "period": 1000, "data": "19 00 00 F0 F7 1F 00 00", "clock": true}
+  },
+  "ignition": {"frame": "575", "byte": 0, "off": "10", "acc": "01", "run": "C7", "off_hold_ms": 3000},
+  "reverse": {"frame": "531", "byte": 0, "mask": "20"},
+  "illumination": {"frame": "635", "byte": 0},
+  "wheel": {
+    "frame": "5C1", "byte": 0, "repeat_ms": 100, "press_ms": 250,
+    "buttons": {"prev": "03", "next": "02", "vol_down": "07", "vol_up": "06", "voice": "2A", "mute": "2B"}
+  },
+  "watchdog_s": 10
+}
