@@ -1,5 +1,7 @@
 # RNS 510 Bench Emulator
 
+[![Tests](https://github.com/KitioAdfafas/VW-RNS-510-Can-Emulator/actions/workflows/tests.yml/badge.svg)](https://github.com/KitioAdfafas/VW-RNS-510-Can-Emulator/actions/workflows/tests.yml)
+
 Run a VW RNS 510 navigation radio on your desk, without the car. An Arduino with an
 MCP2515 CAN board plays the part of the car on the Infotainment CAN bus. A Python
 app on the PC tells it what to send and shows what the radio reports back.
